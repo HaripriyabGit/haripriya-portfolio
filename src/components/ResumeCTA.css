@@ -1,0 +1,73 @@
+.resume-cta {
+  padding: 120px 10%;
+  background: #0b0b0f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+@media (max-width: 768px) {
+
+  .cta-card {
+    padding: 40px 20px;
+  }
+
+  .cta-card h2 {
+    font-size: 26px;
+  }
+
+  .cta-card p {
+    font-size: 14px;
+  }
+}
+
+.cta-card {
+  max-width: 800px;
+  width: 100%;
+  padding: 60px 40px;
+  border-radius: 20px;
+  text-align: center;
+
+  background: linear-gradient(145deg, #111, #1a1a1f);
+  border: 1px solid rgba(255, 46, 46, 0.2);
+
+  box-shadow: 0 0 40px rgba(255, 46, 46, 0.08);
+  transition: 0.3s ease;
+}
+
+.cta-card:hover {
+  box-shadow: 0 0 60px rgba(255, 46, 46, 0.3);
+}
+
+.cta-card h2 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.cta-card h2 span {
+  color: #ff2e2e;
+}
+
+.cta-card p {
+  color: #aaa;
+  margin-bottom: 40px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.cta-btn {
+  display: inline-block;
+  padding: 14px 30px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 500;
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+  transition: 0.3s ease;
+}
+
+.cta-btn:hover {
+  background: #ff2e2e;
+  color: white;
+  box-shadow: 0 0 25px rgba(255, 46, 46, 0.6);
+}

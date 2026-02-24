@@ -1,0 +1,110 @@
+.contact {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* Main Heading */
+.Contact-title {
+  font-size: 60px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.Contact-title span {
+  color: #ff3b3b;
+}
+
+/* Subtitle */
+.Contact-subtitle {
+  color: #9ca3af;
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+/* Email + Location */
+.Contact-contact p {
+  margin: 6px 0;
+  color: #cbd5e1;
+  font-size: 15px;
+}
+
+/* Social Buttons */
+.Contact-socials {
+  margin-top: 20px;
+}
+
+.Contact-socials button {
+  background: rgba(30, 30, 30, 0.6);
+  border: 1px solid rgba(255,255,255,0.1);
+  padding: 8px 20px;
+  margin: 8px;
+  border-radius: 10px;
+  color: #cbd5e1;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.Contact-socials button:hover {
+  border-color: #ff3b3b;
+  color: white;
+}
+
+/* Main Red Button */
+.Contact-btn {
+  margin-top: 30px;
+  padding: 14px 32px;
+  background: #ff3b3b;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  box-shadow: 0 0 25px rgba(255, 59, 59, 0.5);
+}
+/* CONTACT RESPONSIVE */
+@media (max-width: 768px) {
+
+  .contact {
+    padding: 80px 6%;
+    text-align: center;
+  }
+
+  .Contact-title {
+    font-size: 28px;
+  }
+
+  .Contact-subtitle {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+
+  .Contact-contact {
+    margin: 20px 0;
+    font-size: 14px;
+  }
+
+  .Contact-socials {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+  }
+
+  .Contact-socials a button {
+    width: 200px;
+  }
+
+  .Contact-btn {
+    width: 220px;
+    margin-top: 20px;
+  }
+}
+
+.Contact-btn:hover {
+  box-shadow: 0 0 45px rgba(255, 59, 59, 0.9);
+}
